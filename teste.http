@@ -1,0 +1,34 @@
+### POST - Criar usuário
+POST http://localhost/sistema/cliente.php
+Content-Type: application/json
+
+{
+    "nome": "joão",
+    "sobrenome": "alves",
+    "email": "joao.69874558d@example.com",
+    "telefone": "(11) 1534-5678"
+}
+
+###
+### GET - Listar todos os usuários
+GET http://localhost/sistema/cliente.php
+
+###
+### GET - Buscar usuário por ID
+GET http://localhost/sistema/cliente.php?id=7
+
+###
+### PUT - Atualizar usuário por ID
+PUT http://localhost/sistema/cliente.php?id=1
+Content-Type: application/json
+
+{
+    "nome": "João",
+    "sobrenome": "Santos",
+    "email": "joao.novo@example.com",
+    "telefone": "(11) 9999-9999"
+}
+
+###
+### DELETE - Deletar usuário por ID
+DELETE http://localhost/sistema/cliente.php?id=1
